@@ -23,7 +23,7 @@ a { color: inherit; text-decoration: none; }
 .nav-link { color: #c6c7c1 !important; font: 500 .72rem "DM Mono", monospace; letter-spacing: .06em; text-transform: uppercase; transition: color .2s; }
 .nav-link:hover, .nav-link:focus { color: var(--orange) !important; }
 .hero-section { position: relative; background: var(--paper); color: var(--ink); padding: 86px 0 75px; }
-.eyebrow, .hero-kicker, .mini-label, .info-key, .card-tag, .card-foot, .small-note, .visual-topline, .visual-bottomline, .gallery-item > p, .site-footer p, .back-top { font: 500 .68rem "DM Mono", monospace; letter-spacing: .1em; }
+.eyebrow, .hero-kicker, .mini-label, .info-key, .card-tag, .small-note, .visual-topline, .visual-bottomline, .gallery-item > p, .site-footer p, .back-top { font: 500 .68rem "DM Mono", monospace; letter-spacing: .1em; }
 .eyebrow { color: var(--orange); margin-bottom: 18px; }
 .status-dot { display: inline-block; width: 8px; height: 8px; background: var(--orange); border-radius: 50%; margin-right: 8px; box-shadow: 0 0 0 4px rgba(255,107,53,.15); }
 .hero-kicker { margin: 0 0 12px; color: #575b5a; }
@@ -63,10 +63,9 @@ h1 { font-size: clamp(4rem, 8vw, 7.2rem); letter-spacing: -.025em; margin: 0 0 2
 .card-number { position: absolute; top: 20px; right: 22px; color: rgba(240,238,231,.25); font: 800 2.5rem "Barlow Condensed", sans-serif; }
 .highlight-card .card-number { color: rgba(16,18,20,.25); }
 .card-tag { color: var(--cyan); font-size: .62rem; margin: 0 0 40px; }
-.highlight-card .card-tag, .highlight-card .muted-copy, .highlight-card .card-foot { color: rgba(16,18,20,.72); }
+.highlight-card .card-tag, .highlight-card .muted-copy, .highlight-card { color: rgba(16,18,20,.72); }
 .timeline-card h3 { font-size: 1.8rem; margin-bottom: 14px; max-width: 90%; }
 .timeline-card .muted-copy { font-size: .82rem; }
-.card-foot { margin-top: auto; padding-top: 18px; font-size: .58rem; color: var(--orange); }
 .hobby-card { background: var(--panel); border: 1px solid var(--line); padding: 25px; min-height: 235px; position: relative; }
 .hobby-symbol { color: var(--orange); font-size: 2.2rem; margin-bottom: 25px; }
 .hobby-card .card-tag { margin-bottom: 13px; }
@@ -127,7 +126,6 @@ h1 { font-size: 3.8rem; }
 .about-text { padding: 0; }
 .gallery-placeholder { padding: 12px; } /**/
 }
-
 .hero-section .hero-ticker { display: block; padding: 13px 0; }
 .ticker-track { display: flex; width: max-content; animation: ticker-scroll 20s linear infinite; }
 .ticker-group { display: flex; flex-shrink: 0; justify-content: space-around; gap: 20px; min-width: 100vw; padding-right: 20px; }
