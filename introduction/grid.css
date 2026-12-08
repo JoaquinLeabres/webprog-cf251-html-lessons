@@ -1,0 +1,22 @@
+/* CSS Grid layouts and responsive grid structure. */
+.about-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: 30px; }
+.info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 25px; margin-top: 30px; border-top: 1px solid var(--line); }
+.timeline-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+.hobby-grid { display: grid; grid-template-columns: 1.15fr 1fr 1fr; gap: 15px; }
+.gallery-grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr; grid-template-rows: 190px 190px; gap: 15px; }
+.gallery-tall { grid-row: span 2; }
+.social-links a { display: grid; grid-template-columns: 35px 1fr 20px; gap: 12px; padding: 18px 0; border-bottom: 1px solid var(--line); font: 700 .85rem "DM Mono", monospace; letter-spacing: .06em; transition: color .2s, padding .2s; }
+@media (max-width: 767.98px) {
+.hero-grid, .about-layout, .goals-layout, .social-layout { grid-template-columns: 1fr; }
+.timeline-grid { grid-template-columns: 1fr; }
+.hobby-grid { grid-template-columns: 1fr 1fr; }
+.hobby-large { grid-row: auto; grid-column: span 2; min-height: 260px; }
+.gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 210px 160px 160px; }
+.gallery-tall { grid-row: span 2; }
+}
+@media (max-width: 480px) {
+.info-grid { grid-template-columns: 1fr; }
+.hobby-grid { grid-template-columns: 1fr; }
+.hobby-large { grid-column: auto; }
+.gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 180px 140px 140px; gap: 10px; }
+}

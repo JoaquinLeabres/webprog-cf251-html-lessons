@@ -1,0 +1,14 @@
+/* Bootstrap component customization for this portfolio. */
+.navbar-toggler {
+  border-color: rgba(240, 238, 231, .35);
+  border-radius: 0;
+}
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 .18rem rgba(216, 250, 0, .25);
+}
+.navbar-toggler-icon {
+  filter: brightness(0) saturate(100%) invert(88%) sepia(93%) saturate(1644%) hue-rotate(17deg) brightness(104%) contrast(103%);
+}
+.navbar-nav .nav-link.active {
+  color: #D8FA00 !important;
+}
