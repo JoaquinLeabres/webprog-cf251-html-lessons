@@ -136,4 +136,6 @@ h1 { font-size: 3.8rem; }
 @media (prefers-reduced-motion: reduce) {
   .ticker-track { animation: none; }
 }
-.portrait-photo {display: block; width: 100%; height: 335px; object-fit: cover; object-position: center;}
+.hero-visual {min-width: 0;}
+.portrait-frame .portrait-photo { display: block; width: 100%; max-width: 100%; height: 335px; object-fit: cover; object-position: center;
+}
