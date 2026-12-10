@@ -1,4 +1,3 @@
-// Page interactions: active navigation state and back-to-top control.
 const sections = document.querySelectorAll("main section[id]");
 const navLinks = document.querySelectorAll(".nav-link");
 const backToTop = document.getElementById("backToTop");

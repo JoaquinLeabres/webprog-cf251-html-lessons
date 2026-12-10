@@ -1,4 +1,3 @@
-// Bootstrap-specific behavior: close the mobile navigation after a link is selected.
 document.querySelectorAll(".nav-link").forEach((link) => {
   link.addEventListener("click", () => {
     const navMenu = document.getElementById("mainNav");

@@ -1,4 +1,3 @@
-/* Flexbox layouts and responsive alignment. */
 .hero-grid { display: grid; grid-template-columns: 1.08fr .92fr; gap: 65px; align-items: center; min-height: 490px; }
 .hero-actions { display: flex; gap: 25px; align-items: center; flex-wrap: wrap; margin-top: 30px; }
 .visual-topline, .visual-bottomline { display: flex; justify-content: space-between; color: #606562; padding: 9px 0; font-size: .6rem; }
