@@ -139,5 +139,5 @@ h1 { font-size: 3.8rem; }
 .portrait-frame .portrait-photo { display: block; width: 100%; max-width: 100%; height: 335px; object-fit: cover; object-position: center;
 }
 
-.gallery-placeholder img { position: absolute; inset: 4px; width: calc(100% - 8px); height: calc(100% - 8px); object-fit: cover; border-radius: 24px 0 24px 0; clip-path: polygon(0 0, calc(100% - var(--cut) + 3px) 0, 100% calc(var(--cut) - 3px), 100% 100%, calc(var(--cut) - 3px) 100%, 0 calc(100% - var(--cut) + 3px));
+.gallery-photo { display: block; width: 100%; height: calc(100% - 25px); min-height: 150px; object-fit: cover; object-position: center;
 }
