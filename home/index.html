@@ -14,6 +14,8 @@
     <link rel="stylesheet" href="style/style.css" />
     <link rel="stylesheet" href="style/flexbox.css" />
     <link rel="stylesheet" href="style/grid.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;700&family=Rubik:ital,wght@0,400;0,700;0,800;1,800;1,900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style/player.css" />
     <script src="https://cdn.jsdelivr.net/npm/vue@3.4.21/dist/vue.global.prod.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/embla-carousel@8.1.5/embla-carousel.umd.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/embla-carousel-autoplay@8.1.5/embla-carousel-autoplay.umd.js"></script>
@@ -357,8 +359,37 @@
       <span class="tag">Designed as a personal space — 2026</span>
       <a class="tag" href="#about">Back to top ↑</a>
     </footer>
-
+    <div class="mp" id="mp">
+      <div class="mp-tabs">
+        <button type="button" class="mp-tab" id="mp-open" aria-label="Music player" aria-expanded="false" aria-controls="mp-panel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v10.6A4 4 0 1 0 14 17V7h5V3z" /></svg>
+        </button>
+        <button type="button" class="mp-tab" id="mp-mute" aria-label="Mute" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9zM15 8.5a5 5 0 0 1 0 7v-2a3 3 0 0 0 0-3z" /></svg>
+        </button>
+      </div>
+      <div class="mp-panel" id="mp-panel" inert>
+        <div class="mp-disk" aria-hidden="true"><img id="mp-cover" src="images/listen/wallows.jpg" alt="" /></div>
+        <div class="mp-info">
+          <div class="mp-artist" id="mp-artist"></div>
+          <div class="mp-title" id="mp-title"></div>
+        </div>
+        <input class="mp-seek" id="mp-seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="Song progress" />
+        <div class="mp-time"><span id="mp-now">0:00</span><span id="mp-len">0:00</span></div>
+        <div class="mp-extra">
+          <button type="button" id="mp-fav" aria-label="Favorite" aria-pressed="false">&#9829;</button>
+          <a id="mp-link" aria-label="Open song link" target="_blank" rel="noopener">&#128279;&#65038;</a>
+        </div>
+        <div class="mp-ctrl">
+          <button type="button" id="mp-prev" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2v14H6zM19 5v14L9 12z" /></svg></button>
+          <button type="button" id="mp-play" class="mp-play" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg></button>
+          <button type="button" id="mp-next" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 5h2v14h-2zM5 5l10 7-10 7z" /></svg></button>
+        </div>
+      </div>
+    </div>
+    
     <script src="function/js.js"></script>
     <script src="function/vue.js"></script>
+    <script src="function/player.js"></script>
   </body>
 </html>
