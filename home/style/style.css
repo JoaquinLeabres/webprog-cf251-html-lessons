@@ -1,4 +1,3 @@
-/* style.css: colors, type, borders, effects (layout lives in flexbox.css and grid.css) */
 :root {
   --bg: #0b0b0b;
   --pn: #161616;
@@ -28,9 +27,6 @@ body {
   color: var(--tx);
   font-family: "Rubik", system-ui, sans-serif;
   overflow-x: hidden;
-}
-[v-cloak] {
-  display: none;
 }
 a {
   color: var(--lime);
@@ -275,9 +271,19 @@ h3 {
     0 0 0 1px var(--lime),
     8px 8px 0 rgba(216, 255, 31, 0.25);
 }
-.opt h3 {
+.opt .tag,
+.opt-title,
+.opt-desc {
+  display: block;
+}
+.opt-title {
   font-size: 34px;
   margin: 6px 0 10px;
+}
+.opt-desc {
+  line-height: 1.55;
+  color: var(--mu);
+  font-size: 16px;
 }
 .opt .go {
   position: absolute;
@@ -496,4 +502,15 @@ footer .tag:first-child {
     transition: none !important;
     scroll-behavior: auto !important;
   }
+}
+.res ul {
+  padding-left: 20px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.res li {
+  margin-bottom: 12px;
+}
+.res h2 {
+  font-size: 32px;
 }

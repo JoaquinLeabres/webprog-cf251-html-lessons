@@ -1,4 +1,3 @@
-/* vue.js: the Vue 3 app. Uses Embla Carousel + Autoplay. Needs js.js loaded first. */
 const Carousel = {
   props: ["items", "paused"],
   emits: ["open"],
@@ -27,6 +26,7 @@ const Carousel = {
 };
 
 Vue.createApp({
+  template: "#app-template",
   components: { Carousel },
   data() {
     return {

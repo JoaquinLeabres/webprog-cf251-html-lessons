@@ -1,4 +1,3 @@
-/* js.js: plain JavaScript (data and helpers). Loaded before vue.js. */
 const G = [
   "linear-gradient(160deg,#d8ff1f,#2a3300)",
   "linear-gradient(160deg,#19d3f3,#06222a)",
@@ -9,7 +8,6 @@ const G = [
 ];
 const slug = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-");
 
-/* Carousel cards. Image path: images/<folder>/<title-as-slug>.jpg, e.g. images/play/valorant.jpg */
 const mk = (list, kind, folder) =>
   list.map((x, i) => ({
     t: x[0],
@@ -57,7 +55,6 @@ const DATA = {
   ),
 };
 
-/* Education and project switcher */
 const EDU = [
   {
     k: "Current education",
@@ -79,8 +76,6 @@ const EDU = [
   },
 ];
 
-/* Gallery collage: tile sizes repeat in this pattern (t11 = 1x1, t12 = 1 wide 2 tall, t21 = 2 wide 1 tall, t22 = 2x2).
-   The first four use the file names from your original site; the rest are images/gallery-05.jpg and up. */
 const SIZES = [
   "t22",
   "t11",
@@ -103,7 +98,6 @@ const GALLERY = SIZES.map((size, i) => ({
   src: "images/gallery/img" + GALLERY_FILES[i] + ".jpg",
 }));
 
-/* Guestbook storage (kept in this visitor's own browser only) */
 const loadBook = () => {
   try {
     return JSON.parse(localStorage.getItem("gb")) || [];
